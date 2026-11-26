@@ -1,5 +1,7 @@
 # date-tool-mcp-vlnaim
 
+<img src="assets/icon.jpg" alt="date-tool-mcp-vlnaim icon" width="128" />
+
 一个基于 [FastMCP](https://github.com/modelcontextprotocol/python-sdk) 的极简 MCP Server，提供一个日期查询工具。
 
 ## 功能
@@ -62,6 +64,7 @@ date-tool-mcp-vlnaim/
 ├── server.py          # MCP Server 定义（FastMCP + get_today 工具）
 ├── requirements.txt   # 依赖
 ├── chatmcp.yaml       # ChatMCP 商店元数据
+├── assets/icon.jpg    # 图标
 ├── LICENSE            # MIT 协议
 ├── .gitignore
 └── README.md
