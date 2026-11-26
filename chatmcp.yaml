@@ -1,0 +1,26 @@
+name: date-tool-mcp
+description: 基于 FastMCP 的日期查询 MCP Server，提供 get_today 工具，返回当前年月日（YYYY-MM-DD）
+author: vlnaim
+license: MIT
+tags:
+  - date
+  - datetime
+  - time
+  - fastmcp
+
+params:
+  type: object
+  properties: {}
+
+local: |
+  python server.py
+
+config: |
+  {
+    "mcpServers": {
+      "date-tool-mcp": {
+        "command": "python",
+        "args": ["server.py"]
+      }
+    }
+  }
