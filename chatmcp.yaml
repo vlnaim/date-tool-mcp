@@ -1,4 +1,4 @@
-name: date-tool-mcp
+name: date-tool-mcp-vlnaim
 description: 基于 FastMCP 的日期查询 MCP Server，提供 get_today 工具，返回当前年月日（YYYY-MM-DD）
 author: vlnaim
 license: MIT
@@ -18,7 +18,7 @@ local: |
 config: |
   {
     "mcpServers": {
-      "date-tool-mcp": {
+      "date-tool-mcp-vlnaim": {
         "command": "python",
         "args": ["server.py"]
       }

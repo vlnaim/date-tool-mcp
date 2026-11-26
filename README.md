@@ -1,4 +1,4 @@
-# date-tool-mcp
+# date-tool-mcp-vlnaim
 
 一个基于 [FastMCP](https://github.com/modelcontextprotocol/python-sdk) 的极简 MCP Server，提供一个日期查询工具。
 
@@ -32,7 +32,7 @@ python server.py
 如果 `python` 不在 PATH 中（例如使用 conda 虚拟环境），请改用解释器的绝对路径：
 
 ```powershell
-& "C:\path\to\envs\your-env\python.exe" "C:\path\to\date-tool-mcp\server.py"
+& "C:\path\to\envs\your-env\python.exe" "C:\path\to\date-tool-mcp-vlnaim\server.py"
 ```
 
 ## 在客户端中配置
@@ -44,10 +44,10 @@ from langchain_mcp_adapters.client import MultiServerMCPClient
 
 client = MultiServerMCPClient(
     {
-        "date-tool-mcp": {
+        "date-tool-mcp-vlnaim": {
             "transport": "stdio",
             "command": "python",
-            "args": ["/absolute/path/to/date-tool-mcp/server.py"],
+            "args": ["/absolute/path/to/date-tool-mcp-vlnaim/server.py"],
         }
     }
 )
@@ -58,7 +58,7 @@ client = MultiServerMCPClient(
 ## 项目结构
 
 ```
-date-tool-mcp/
+date-tool-mcp-vlnaim/
 ├── server.py          # MCP Server 定义（FastMCP + get_today 工具）
 ├── requirements.txt   # 依赖
 ├── chatmcp.yaml       # ChatMCP 商店元数据
@@ -72,7 +72,7 @@ date-tool-mcp/
 如需通过 HTTP 常驻运行（SSE / Streamable HTTP），修改 `server.py`：
 
 ```python
-mcp = FastMCP("date-tool-mcp", host="127.0.0.1", port=8000)
+mcp = FastMCP("date-tool-mcp-vlnaim", host="127.0.0.1", port=8000)
 
 if __name__ == "__main__":
     # SSE: 客户端连接 http://127.0.0.1:8000/sse
