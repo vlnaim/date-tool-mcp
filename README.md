@@ -10,6 +10,23 @@
 | --- | --- | --- |
 | `get_today` | 返回当前的年月日 | `YYYY-MM-DD`，如 `2026-11-26` |
 
+## 快速开始
+
+在任意支持 MCP 的客户端（Claude Desktop、Cursor、Cherry Studio、ChatMCP 等）中添加以下配置即可使用：
+
+```json
+{
+  "mcpServers": {
+    "date-tool-mcp-vlnaim": {
+      "command": "python",
+      "args": ["/absolute/path/to/date-tool-mcp-vlnaim/server.py"]
+    }
+  }
+}
+```
+
+也可以使用 `chatmcp.yaml` 中提供的 `config` 字段，内容与上面一致。
+
 ## 环境要求
 
 - Python 3.10+
